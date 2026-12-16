@@ -1,0 +1,7 @@
+node_modules/
+.sites-runtime/
+dist/
+worker/seed-meta.json
+.env
+.env.*
+!.env.example

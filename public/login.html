@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar · OBZ</title><link rel="stylesheet" href="/gestao.css"></head><body>
+<header><a href="/gestao.html">OBZ <small>Gestão de despesas</small></a></header>
+<main style="max-width:520px"><article><h1 id="title">Entrar no OBZ</h1>
+<form id="login" style="display:grid;gap:14px">
+<label id="emailLabel">E-mail<input name="email" type="email" autocomplete="email" required></label>
+<label id="passwordLabel">Senha<input name="password" type="password" autocomplete="current-password" required></label>
+<button class="primary" id="submit">Entrar</button>
+</form><p id="feedback" role="status"></p>
+<nav aria-label="Opções de acesso" id="options"><button type="button" data-mode="signup">Criar conta</button><button type="button" data-mode="recover">Esqueci minha senha</button><button type="button" data-mode="login" hidden>Voltar ao login</button></nav>
+</article></main><script type="module" src="/login.js"></script></body></html>
